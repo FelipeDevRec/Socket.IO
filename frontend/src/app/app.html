@@ -1,0 +1,8 @@
+<div style="margin: 20px;">
+  <h2>Notificações em tempo real</h2>
+  <ul>
+    <li *ngFor="let notif of notifications">
+      {{ notif.timestamp | date:'short' }} - {{ notif.message }}
+    </li>
+  </ul>
+</div>
