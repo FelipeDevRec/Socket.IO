@@ -33,8 +33,9 @@ curl -X POST http://localhost:3000/notify -H "Content-Type: application/json" -d
 ```
 
 ## Capturas de tela
-(Adicione aqui prints do frontend mostrando as notificações recebidas)
-
+![frontend](frontend.png)
+![backend](backend.png)
+![execucao](projetoRodando.png)
 ## Reflexão Técnica
 
 ### Diferenças entre WebSockets e HTTP
